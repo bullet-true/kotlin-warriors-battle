@@ -1,6 +1,6 @@
-![Battle of the warriors]()
-
 # Задание: программа для имитации сражения
+
+![Battle of the warriors](warriors-battle.gif)
 
 ## Цели задания
 
