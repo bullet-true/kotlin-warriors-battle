@@ -3,7 +3,7 @@ import battle.Team
 import kotlin.random.Random
 
 fun main() {
-    println("Введите количество воинов у каждой команде")
+    println("Введите количество воинов в каждой команде")
     var userInput: Int? = readln().toIntOrNull()
     while (userInput == null || userInput <= 0) {
         println("Введите натуральное число больше нуля!")
